@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="css/style.css">
+
+        <link rel="icon" type="image/png" href="images/favicon_io/favicon.ico">
+
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+        <script src="js/general.js" defer></script>
+
+        <title>Camryn Toth Portfolio</title>
+    </head>
+    <body>
+        <header>
+            <nav class="nav-bar">
+                <div class="skip">
+                    <a href="#main">Skip to Main Content</a> 
+                </div>
+
+                <div class="nav-container">
+                    <a class="site-name" href="index.html">
+                        <img src="images/favicon_io/android-chrome-192x192.png" alt="Website logo">
+                    </a>
+
+                    <button class="menu-bars" type="button" aria-label="Open navigation menu">
+                        <span class="bar1"></span>
+                        <span class="bar2"></span>
+                        <span class="bar3"></span>
+                    </button>
+
+                    <ul class="nav-list" id="nav-links">
+                        <li class="nav-item">
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="projects.html">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="resume.html">Resume</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        
+        <main id="main" class="project-page voicemail">
+            <section class="project-detail-card">
+                <div class="project-hero">
+                    <a href="projects.html" class="back-btn">← Back to Projects</a>
+                    <h1>VoiceMail: Intentional Voice Communication Platform</h1>
+                    <p class="project-meta">
+                        <strong>Course:</strong> EECS 498 (Social Computing Systems) <br>
+                        <strong>Co-contributors:</strong> Stacey Chen, Kristine McLaughlin, and Ana Ronquillo Hernandez
+                    </p>
+                </div>
+
+                <article class="project-content">
+                    <video
+                        class="project-hero-img"
+                        controls>
+                        <source src="images/voicemail.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <div class="project-snapshot">
+                        <div>
+                            <span class="snapshot-label">Role</span>
+                            <p>UX Designer &amp; Developer</p>
+                        </div>
+                        <div>
+                            <span class="snapshot-label">Team</span>
+                            <p>4 Members</p>
+                        </div>
+                        <div>
+                            <span class="snapshot-label">Methods</span>
+                            <p>Design, Build &amp; Evaluation</p>
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h2>Project Overview</h2>
+                        <p>
+                            In my EECS 498 course (Social Computing Systems), I worked in a four-member team to develop VoiceMail, 
+                            a web-based system designed to bring a sense of intentionality and emotional nuance back to 
+                            digital voice communication. Inspired by the deliberate pacing of traditional letters, 
+                            our app helped users cultivate deeper relationships despite the interruptions of everyday life. 
+                            I collaborated with my team to create a carefully planned design and build the prototype, then 
+                            coordinated and analyzed user studies to assess our platform’s impact on intimacy and communication frequency.
+                        </p>
+                    </div>
+
+                    <div class="project-section">
+                        <h2>Project Highlights</h2>
+                        <ul>
+                            <li><strong>Design:</strong> Led the creation of user flows and wireframes in Figma, emphasizing purposeful, asynchronous communication.</li>
+                            <li><strong>Development:</strong> Collaborated in building a functional web prototype with React, TypeScript, Node.js, and Firebase. Additionally implemented secure user management with Firestore.</li>
+                            <li><strong>Evaluation:</strong> Deployed pre- and post-surveys and conducted participant interviews to assess sociotechnical impacts, analyzed qualitative feedback with thematic mapping, and ran Wilcoxon Signed-Rank Tests on survey data.</li>
+                            <li><strong>Teamwork:</strong> Partnered with my teammates throughout the design and development process, combining iteration with attentive user feedback.</li>
+                        </ul>
+
+                        <div class="project-media-block">
+                            <h3>Initial Figma Prototype</h3>
+                            <img class="project-inline-img" src="images/voicemail-prototype.png" alt="VoiceMail Figma prototype">
+                        </div>
+
+                        <div class="project-media-block">
+                            <h3>Thematic Analysis With Miro</h3>
+                            <img class="project-inline-img" src="images/voicemail-analysis.png" alt="VoiceMail thematic analysis board in Miro">
+                        </div>
+                    </div>
+
+                    <div class="project-section">
+                        <h2>Impact and Outcomes</h2>
+                        <ul>
+                            <li>Users experienced less social pressure and felt able to communicate with more intention than on typical social media platforms.</li>
+                            <li>The simplified, distraction-free design encouraged focused, one-to-one voice messaging that felt warm and personal.</li>
+                            <li>Both distant and close relationships benefited from deeper connection and more thoughtful conversations that carried over to in-person interactions.</li>
+                            <li>Some onboarding challenges highlighted the need for clearer guidance and norm-setting for users new to the platform.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h2>Lessons Learned</h2>
+                        <ul>
+                            <li>Practiced balancing qualitative and quantitative evaluation for a robust understanding of user impact.</li>
+                            <li>Developed strong communication and project management skills within a multidisciplinary team.</li>
+                            <li>Sharpened the ability to iterate on user feedback and quickly adapt the product to real user needs.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-section">
+                        <h2>Tools and Skills Used</h2>
+                        <ul class="detail-tags">
+                            <li>Figma</li>
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>Node.js</li>
+                            <li>Firebase &amp; Firestore</li>
+                            <li>Thematic Analysis</li>
+                            <li>Wilcoxon Signed-Rank Test</li>
+                            <li>User Interviews &amp; Surveys</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="images/VoiceMail_Report.pdf" class="back-btn" target="_blank" rel="noopener noreferrer">
+                            View Full Report (PDF)
+                        </a>
+                        <a href="images/VoiceMail Poster.pdf" class="back-btn" target="_blank" rel="noopener noreferrer">
+                            View Poster (PDF)
+                        </a>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <h2>Designed and Developed by Camryn Toth</h2>
+
+            <ul class="footer-links">
+                <li><a href="mailto:camrynt@umich.edu">
+                    <img src="images/envelope.svg" alt="Email icon">
+                </a></li>
+                <li><a href="https://www.linkedin.com/in/camryn-toth-41b6a827b">
+                    <img src="images/linkedin.svg" alt="Linkedin logo">
+                </a></li>
+                <li><a href="https://www.instagram.com/camrynt0707/">
+                    <img src="images/instagram.svg" alt="Instagram logo">
+                </a></li>
+                <li><a href="https://www.facebook.com/camryn.toth.703527/">
+                    <img src="images/facebook.svg" alt="Facebook logo">
+                </a></li>
+            </ul> 
+        </footer> 
+    </body>
+</html>
